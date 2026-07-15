@@ -7,50 +7,50 @@ import portalLogo from './images/cat.png';
 const matches = [
     {
         number: '01',
-        teams: 'Aurora vs Nexus',
-        format: 'Upper bracket - BO3',
+        teams: 'Aurora против Nexus',
+        format: 'Верхняя сетка - BO3',
         time: '18:00',
-        status: 'Soon',
+        status: 'Скоро',
     },
     {
         number: '02',
-        teams: 'Falcons vs Titan',
-        format: 'Elimination - BO5',
+        teams: 'Falcons против Titan',
+        format: 'Матч на вылет - BO5',
         time: '20:30',
-        status: 'Hot',
+        status: 'Горячо',
     },
     {
         number: '03',
-        teams: 'Nova vs Rift',
-        format: 'Showmatch - BO1',
+        teams: 'Nova против Rift',
+        format: 'Шоу-матч - BO1',
         time: '22:00',
-        status: 'Late',
+        status: 'Поздно',
     },
 ];
 
 const news = [
     {
-        tag: 'Breaking',
-        title: 'World champions lose the first qualification match',
-        text: 'The favorite drops to the lower bracket after a fast and nervous opening map.',
+        tag: 'Срочно',
+        title: 'Чемпионы мира проигрывают первый матч квалификации',
+        text: 'Главный фаворит падает в нижнюю сетку после быстрой и нервной стартовой карты.',
     },
     {
-        tag: 'Transfer',
-        title: 'A star player returns before the summer play-off',
-        text: 'Analysts expect this move to change the balance between the top teams.',
+        tag: 'Трансфер',
+        title: 'Звездный игрок возвращается перед летним плей-офф',
+        text: 'Аналитики ждут, что этот переход изменит баланс сил среди сильнейших команд.',
     },
     {
-        tag: 'Guide',
-        title: 'Play-off route: key matches, risks, and hidden favorites',
-        text: 'A short overview of the teams that can surprise the audience this week.',
+        tag: 'Гайд',
+        title: 'Путь плей-офф: ключевые матчи, риски и скрытые фавориты',
+        text: 'Короткий обзор команд, которые могут удивить зрителей уже на этой неделе.',
     },
 ];
 
 const players = [
     ['ShadowFox', 'Aurora', '98.4 MVP'],
-    ['Mira', 'Nova', '96.8 Carry'],
-    ['Razor', 'Titan', '95.1 Entry'],
-    ['Kyr', 'Falcons', '93.7 Support'],
+    ['Mira', 'Nova', '96.8 Керри'],
+    ['Razor', 'Titan', '95.1 Энтри'],
+    ['Kyr', 'Falcons', '93.7 Саппорт'],
 ];
 
 export const MainPage: React.FC = () => {
@@ -58,7 +58,7 @@ export const MainPage: React.FC = () => {
 
     useEffect(() => {
         const updateDate = () => {
-            const date = new Date().toLocaleDateString('en-US', {
+            const date = new Date().toLocaleDateString('ru-RU', {
                 day: 'numeric',
                 month: 'long',
                 weekday: 'long',
@@ -82,58 +82,58 @@ export const MainPage: React.FC = () => {
                     <a className="brand-link" href="#/main">
                         <span className="brand-mark">CP</span>
                         <span className="brand-text">
-                            <span className="brand-caption">Practice 2026</span>
+                            <span className="brand-caption">Практика 2026</span>
                             <strong>Cyber Pulse</strong>
                         </span>
                     </a>
 
-                    <nav className="site-nav" aria-label="Main navigation">
-                        <a href="#/main">News</a>
-                        <a href="#/tournaments">Matches</a>
-                        <a href="#/players">Players</a>
-                        <a href="#/teams">Teams</a>
+                    <nav className="site-nav" aria-label="Главная навигация">
+                        <a href="#/main">Новости</a>
+                        <a href="#/tournaments">Матчи</a>
+                        <a href="#/players">Игроки</a>
+                        <a href="#/teams">Команды</a>
                     </nav>
 
                     <div className="header-status">
                         <span className="live-dot" />
-                        <span>16 live events</span>
+                        <span>16 live-событий</span>
                     </div>
                 </header>
 
                 <section className="hero-section">
                     <div className="hero-content">
-                        <p className="section-caption">Cybersport / season 2026</p>
+                        <p className="section-caption">Киберспорт / сезон 2026</p>
                         <h1 className="hero-title">
-                            Play louder than everyone
+                            Играй громче всех
                         </h1>
                         <p className="hero-description">
-                            A main page for the esports portal: match schedule, hot news, team rating,
-                            player highlights, and community updates in one place.
+                            Главный экран твоего сезона в киберспорте: расписание матчей, горячие новости,
+                            рейтинг команд, сильнейшие игроки и движение комьюнити в одном месте.
                         </p>
 
                         <div className="hero-actions">
-                            <a className="primary-button" href="#/tournaments">Open matches</a>
-                            <a className="secondary-button" href="#/teams">View teams</a>
+                            <a className="primary-button" href="#/tournaments">Смотреть сетку</a>
+                            <a className="secondary-button" href="#/teams">Открыть команды</a>
                         </div>
                     </div>
 
                     <article className="event-card">
-                        <img className="event-logo" src={portalLogo} alt="Cyber Pulse mark" />
-                        <p className="section-caption">Main event</p>
-                        <h2>Aurora vs Nova</h2>
-                        <p>Grand final starts at 20:30. The winner takes first place in the season rating.</p>
+                        <img className="event-logo" src={portalLogo} alt="Знак Cyber Pulse" />
+                        <p className="section-caption">Главное событие</p>
+                        <h2>Aurora против Nova</h2>
+                        <p>Гранд-финал стартует в 20:30. Победитель забирает первое место в рейтинге сезона.</p>
                     </article>
                 </section>
 
-                <section className="date-panel" aria-label="Current date">
-                    <span>Today</span>
+                <section className="date-panel" aria-label="Текущая дата">
+                    <span>Сегодня</span>
                     <strong>{currentDate}</strong>
                 </section>
 
                 <section className="content-section">
                     <div className="section-heading">
-                        <p className="section-caption">Tournaments</p>
-                        <h2>Match schedule</h2>
+                        <p className="section-caption">Турниры</p>
+                        <h2>Расписание матчей</h2>
                     </div>
 
                     <div className="match-list">
@@ -155,8 +155,8 @@ export const MainPage: React.FC = () => {
 
                 <section className="content-section">
                     <div className="section-heading">
-                        <p className="section-caption">News</p>
-                        <h2>Important stories</h2>
+                        <p className="section-caption">Новости</p>
+                        <h2>Главные события</h2>
                     </div>
 
                     <div className="news-grid">
@@ -172,8 +172,8 @@ export const MainPage: React.FC = () => {
 
                 <section className="content-section player-section">
                     <div className="section-heading">
-                        <p className="section-caption">Players</p>
-                        <h2>Season leaders</h2>
+                        <p className="section-caption">Игроки</p>
+                        <h2>Лидеры сезона</h2>
                     </div>
 
                     <div className="player-list">
@@ -191,8 +191,8 @@ export const MainPage: React.FC = () => {
                 </section>
 
                 <footer className="site-footer">
-                    <p>Cyber Pulse - esports portal as a digital arena.</p>
-                    <span>Updated: {currentDate}</span>
+                    <p>Cyber Pulse - киберспортивный портал как цифровая арена.</p>
+                    <span>Обновлено: {currentDate}</span>
                 </footer>
             </div>
         </div>
